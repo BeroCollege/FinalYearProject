@@ -16,8 +16,8 @@ Open a terminal and run:
 # Install Python dependencies (only needed once)
 pip install -r robot/requirements.txt
 
-# Run the Headless Server (Background Mode)
-python robot/headless_server.py
+# Run the Robot Vision System (Background Mode)
+python robot/main.py
 ```
 
 *Note: This will turn on your webcam light. It runs on port 5001.*
